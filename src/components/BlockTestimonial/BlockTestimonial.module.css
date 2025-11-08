@@ -1,0 +1,50 @@
+.blockTestimonial {
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  padding: 30px 20px;
+  max-width: 297px;
+  width: 100%;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  transition: 0.5s;
+
+  &:hover {
+    background-color: #07f;
+    color: #fff;
+  }
+
+  &.active {
+    background-color: #07f;
+    color: #fff;
+  }
+
+  .img {
+    border-radius: 100%;
+  }
+
+  .text {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 125%;
+    color: #000;
+  }
+
+  .title {
+    font-weight: 600;
+    font-size: 16px;
+    text-transform: uppercase;
+    text-align: center;
+    color: #000;
+  }
+
+  .subtitle {
+    font-weight: 400;
+    font-size: 16px;
+    text-align: center;
+    color: #666;
+  }
+}

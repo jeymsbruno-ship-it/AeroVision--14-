@@ -1,0 +1,86 @@
+.ourProjects {
+  max-width: 1298px;
+  width: 100%;
+  margin: clamp(1.875rem, 0.625rem + 6.25vw, 6.25rem) auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(1.875rem, 1.518rem + 1.79vw, 3.125rem);
+  text-align: center;
+  padding: 0 10px;
+
+  .subtitle {
+    font-weight: 600;
+    font-size: clamp(1.125rem, 1.089rem + 0.18vw, 1.25rem);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #0078ff;
+    margin-bottom: clamp(-2.188rem, -2.348rem + 0.8vw, -1.625rem);
+  }
+
+  .title {
+    font-size: clamp(2.5rem, 2.321rem + 0.89vw, 3.125rem);
+    line-height: 100%;
+    color: #222;
+    max-width: 684px;
+  }
+
+  .block_one {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: clamp(0.938rem, 0.777rem + 0.8vw, 1.5rem);
+
+    .btn {
+      border: 1px solid #07f;
+      border-radius: 50px;
+      padding: 17px 33px;
+      background-color: #fff;
+      font-weight: 600;
+      font-size: clamp(0.938rem, 0.848rem + 0.45vw, 1.25rem);
+      color: #07f;
+      transition: 0.5s;
+      cursor: pointer;
+
+      &:hover {
+        background-color: #07f;
+        color: #fff;
+      }
+
+      &.active {
+        background-color: #07f;
+        color: #fff;
+      }
+    }
+  }
+
+  .block_two {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+
+    .card {
+      .btn {
+        cursor: pointer;
+        border: 1px solid #07f;
+        border-radius: 50px;
+        padding: 10px 20px;
+        background-color: #fff;
+        font-weight: 600;
+        font-size: clamp(0.938rem, 0.848rem + 0.45vw, 1.25rem);
+        color: #07f;
+        transition: 0.5s;
+        margin-top: 20px;
+
+        &:hover {
+          background-color: #07f;
+          color: #fff;
+        }
+      }
+    }
+  }
+}

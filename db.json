@@ -1,0 +1,49 @@
+{
+  "categoriesData": [
+    {
+      "category": "Quo officiis ex dict",
+      "images": [
+        {
+          "src": "https://www.xigugurijawyn.com.au"
+        }
+      ],
+      "id": 1
+    },
+    {
+      "id": 2,
+      "category": "UI/UX Design",
+      "images": [
+        {
+          "src": "/preview1.jpg"
+        },
+        {
+          "src": "/preview2.jpg"
+        }
+      ]
+    },
+    {
+      "category": "Wordpress",
+      "images": [
+        {
+          "src": "/preview5.jpg"
+        },
+        {
+          "src": "/preview6.jpg"
+        }
+      ],
+      "id": 3
+    },
+    {
+      "id": 4,
+      "category": "Wordpress",
+      "images": [
+        {
+          "src": "/preview5.jpg"
+        },
+        {
+          "src": "/preview6.jpg"
+        }
+      ]
+    }
+  ]
+}

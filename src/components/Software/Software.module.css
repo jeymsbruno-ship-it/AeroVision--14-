@@ -1,0 +1,12 @@
+.software {
+  padding: clamp(2.5rem, 2.054rem + 2.23vw, 4.063rem) 10px;
+  background-color: #f8f8f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+
+  @media (max-width: 1360px) {
+    gap: 20px;
+  }
+}
